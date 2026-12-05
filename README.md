@@ -80,6 +80,8 @@ Install the [Arduino IDE](https://www.arduino.cc/en/software) if you haven't alr
 - Connect the board and make sure the CH55x is in bootloader mode. 
 - Click **Upload**.
 
+Note: Users reported that firmware compiled with CH55xduino versions newer than 0.0.16 is not recognized by the PC (e.g. Windows shows the device as *USB\VID_0000&PID_0005* and it reconnects continuously). If this happens, install version 0.0.16 of CH55xduino via **Tools -> Board -> Boards Manager**, or use the makefile or the pre-compiled binary instead.
+
 # References, Links and Notes
 1. [EasyEDA Design Files](https://oshwlab.com/wagiminator)
 2. [CH551/552 Datasheet](http://www.wch-ic.com/downloads/CH552DS1_PDF.html)
